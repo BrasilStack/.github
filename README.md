@@ -13,4 +13,6 @@
 
 Perfil institucional, governança proposta e orientações de contribuição da BrasilStack.
 
+Site institucional: [brasilstack.com.br](https://brasilstack.com.br/).
+
 O catálogo representa frentes planejadas, não produtos em produção. Os repositórios dos domínios de software estão privados e em desenvolvimento. Este repositório `.github` e o site institucional são públicos; isso não significa que os componentes ou toda a documentação estejam abertos para uso. A BrasilStack é uma iniciativa independente, sem vínculo com órgãos públicos.

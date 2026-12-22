@@ -14,6 +14,8 @@
 
 A **BrasilStack** é uma iniciativa independente em desenvolvimento para reduzir a complexidade do software empresarial brasileiro. A proposta é transformar regras regulatórias, padrões de integração e particularidades nacionais em componentes reutilizáveis, documentados, auditáveis e interoperáveis.
 
+**Site institucional:** [brasilstack.com.br](https://brasilstack.com.br/)
+
 ## O que estamos construindo
 
 | Frente | Projetos prioritários |
