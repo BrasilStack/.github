@@ -12,7 +12,7 @@
 
 # Infraestrutura digital aberta para o Brasil
 
-A **BrasilStack** é uma iniciativa independente para reduzir a complexidade do desenvolvimento de software empresarial brasileiro. Nossa proposta é transformar regras regulatórias, padrões de integração e particularidades nacionais em componentes reutilizáveis, documentados, auditáveis e interoperáveis.
+A **BrasilStack** é uma iniciativa independente em desenvolvimento para reduzir a complexidade do software empresarial brasileiro. A proposta é transformar regras regulatórias, padrões de integração e particularidades nacionais em componentes reutilizáveis, documentados, auditáveis e interoperáveis.
 
 ## O que estamos construindo
 
@@ -25,17 +25,20 @@ A **BrasilStack** é uma iniciativa independente para reduzir a complexidade do 
 | Interoperabilidade | governo, assinatura-digital, simuladores, cli |
 | Expansão | Comércio exterior, licenciamento, proteção de dados e IA |
 
-O catálogo de projetos é um roadmap: os nomes não implicam que os repositórios já estejam publicados ou que as soluções estejam prontas.
+O catálogo de projetos é um roadmap: os nomes não implicam que as soluções estejam prontas. Os repositórios dos domínios de software estão privados e em desenvolvimento. Este repositório `.github` e o site institucional são públicos.
 
 ## Princípios
-- **Aberto por design:** especificações públicas e colaboração.
+- **Aberto por design:** propor especificações reutilizáveis e colaboração, sujeitas a decisões de publicação e licença.
 - **Português no domínio:** terminologia brasileira, sem traduções artificiais.
 - **Auditabilidade:** regras, versões, fontes e vigência.
 - **Interoperabilidade:** contratos estáveis e integração desacoplada.
 - **Segurança:** privacidade, ambientes de teste e revisão especializada.
 
 ## Participe
-Desenvolvedores, contadores, especialistas fiscais, advogados, pesquisadores e empresas podem contribuir com especificações, casos de teste, documentação e revisão de propostas. Veja [como contribuir](../CONTRIBUTING.md) e a [política de segurança](../SECURITY.md).
+Desenvolvedores, contadores, especialistas fiscais, advogados, pesquisadores e empresas podem propor mudanças neste repositório público pelos fluxos habilitados. Contribuições aos domínios de software dependem de acesso aos repositórios privados. Consulte as orientações públicas de [contribuição](../CONTRIBUTING.md) e [segurança](../SECURITY.md).
+
+## Estado atual
+Os componentes de domínio ainda não têm oferta de produto ou suporte comercial. A participação pública limita-se aos repositórios e fluxos que estão públicos/habilitados. Esta iniciativa não representa órgãos públicos nem oferece validação oficial de conformidade.
 
 ## Independência e responsabilidade
 A BrasilStack não representa órgãos públicos e não oferece validação oficial de conformidade. As implementações devem ser verificadas à luz das normas aplicáveis antes de utilização em operações reais.
