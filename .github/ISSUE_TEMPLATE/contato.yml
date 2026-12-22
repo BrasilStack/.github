@@ -1,0 +1,38 @@
+name: Contato institucional
+description: Parceria, patrocínio ou proposta de contribuição
+title: "[Contato] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Este contato será publicado em uma issue pública. Não inclua dados pessoais,
+        informações confidenciais, documentos de clientes ou detalhes de vulnerabilidades.
+  - type: dropdown
+    id: assunto
+    attributes:
+      label: Assunto
+      options:
+        - Parceria institucional
+        - Interesse em patrocínio
+        - Contribuição técnica ou de domínio
+        - Outro contato
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: Mensagem
+      description: Descreva o interesse de forma pública e sem informações sensíveis.
+      placeholder: Contexto e proposta
+    validations:
+      required: true
+      min_length: 20
+      max_length: 3000
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: Entendo que esta mensagem será pública e não inclui informação sensível.
+          required: true
