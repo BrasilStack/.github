@@ -6,6 +6,7 @@
   <img src="assets/branding/badge-projeto.svg" alt="Projeto: BrasilStack">
   <img src="assets/branding/badge-idioma.svg" alt="Idioma: PT-BR">
   <img src="assets/branding/badge-area.svg" alt="Domínio: Institucional">
+  <img src="assets/branding/badge-tipo.svg" alt="Tipo: Institucional">
 </p>
 <!-- brasilstack-brand:end -->
 
